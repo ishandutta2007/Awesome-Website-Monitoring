@@ -50,6 +50,7 @@ Contributions welcome! 🤝 Open a PR to add/update entries. Keep descriptions f
 | [Pulsetic](https://pulsetic.com/) | $9/mo (Solo) | 10 monitors free forever | Bootstrapped (Designmodo) |
 | [Oh Dear](https://ohdear.app/) | €15/mo (Solo, 2 sites) | 10-day free trial only — no permanent free tier | Bootstrapped |
 | [Montastic](https://www.montastic.com/) | $5/mo (Team) | 50 monitors free forever | Bootstrapped (Metadot, 11–50 staff) |
+| [DNS Notify](https://dnsnotify.com/) — Hosted DNS change monitoring with before-and-after email alerts, plus nameserver and certificate/domain expiry monitoring | £5/mo for 5 domains | 7-day free trial | — |
 
 ## 🐙 Open-Source GitHub Projects
 *Sorted by GitHub stars ⭐ (descending).*
