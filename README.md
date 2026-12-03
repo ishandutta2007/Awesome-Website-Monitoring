@@ -50,6 +50,7 @@ Contributions welcome! 🤝 Open a PR to add/update entries. Keep descriptions f
 | [Pulsetic](https://pulsetic.com/) | $9/mo (Solo) | 10 monitors free forever | Bootstrapped (Designmodo) |
 | [Oh Dear](https://ohdear.app/) | €15/mo (Solo, 2 sites) | 10-day free trial only — no permanent free tier | Bootstrapped |
 | [Montastic](https://www.montastic.com/) | $5/mo (Team) | 50 monitors free forever | Bootstrapped (Metadot, 11–50 staff) |
+| [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) — EU-hosted uptime monitoring and status pages | [€9/mo](https://www.trustcomponent.com/en/products/monitoring/pricing) (Solo) | 10 HTTP, ping or TCP monitors at 5-minute intervals and one status page | Privately held, figures undisclosed |
 
 ## 🐙 Open-Source GitHub Projects
 *Sorted by GitHub stars ⭐ (descending).*
