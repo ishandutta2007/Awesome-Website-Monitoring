@@ -50,6 +50,7 @@ Contributions welcome! 🤝 Open a PR to add/update entries. Keep descriptions f
 | [Pulsetic](https://pulsetic.com/) | $9/mo (Solo) | 10 monitors free forever | Bootstrapped (Designmodo) |
 | [Oh Dear](https://ohdear.app/) | €15/mo (Solo, 2 sites) | 10-day free trial only — no permanent free tier | Bootstrapped |
 | [Montastic](https://www.montastic.com/) | $5/mo (Team) | 50 monitors free forever | Bootstrapped (Metadot, 11–50 staff) |
+| [Upsteady](https://www.upsteady.app) | $9.90/mo | 10 monitors free forever | Solo/indie |
 
 ## 🐙 Open-Source GitHub Projects
 *Sorted by GitHub stars ⭐ (descending).*
